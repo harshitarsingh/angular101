@@ -1,10 +1,24 @@
-<h1>Counter App</h1>
-<div style="text-align: center;">
-    <h2 class="count">{{count}}</h2>
-    <div>
-        <button class="btn bg-d" (click)="counter('dec')">Decrement</button>
-        <button class="btn bg-r" (click)="counter('res')">Reset</button>
-        <button class="btn bg-i" (click)="counter('inc')">Increment</button>
-
-    </div>
+<h1>Events</h1>
+<br>
+<br>
+<button (click)="eventClick($event)">Click Event</button>
+<br>
+<br>
+<br>
+<div (mouseenter)="eventClick($event)" style="background-color: blueviolet; width: 90px; height: 40px;">
 </div>
+<br>
+<br>
+<div (mouseleave)="eventClick($event)" style="background-color: lightcoral; width: 90px; height: 40px;">
+</div>
+<br>
+<br>
+<input type="text" (input)="eventClick($event)">
+<br>
+<br>
+<input type="text" (focus)="eventClick($event)">
+<br>
+<br>
+<input type="text" (blur)="eventClick($event)">
+
+
