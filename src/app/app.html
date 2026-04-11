@@ -1,2 +1,10 @@
-<h1> {{name}}</h1>
-<h1> {{getName(10,20)}}</h1>
+<h1>Counter App</h1>
+<div style="text-align: center;">
+    <h2 class="count">{{count}}</h2>
+    <div>
+        <button class="btn bg-d" (click)="counter('dec')">Decrement</button>
+        <button class="btn bg-r" (click)="counter('res')">Reset</button>
+        <button class="btn bg-i" (click)="counter('inc')">Increment</button>
+
+    </div>
+</div>
